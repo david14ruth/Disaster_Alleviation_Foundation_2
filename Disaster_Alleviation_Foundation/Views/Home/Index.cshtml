@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewData["Title"] = "Home";
+}
+
+
+<div class="jumbotron p-4 bg-light rounded-3">
+    <h1 class="display-6">Welcome to the Disaster Alleviation Foundation</h1>
+    <p class="lead">Report incidents, donate resources, and join as a volunteer to support relief efforts.</p>
+    <hr />
+    <p>
+        <a class="btn btn-primary" href="@Url.Action("Create","Home")">Report Incident</a>
+        <a class="btn btn-success" href="@Url.Action("DonationCreate","Home")">Donate Resources</a>
+        <a class="btn btn-outline-secondary" href="@Url.Action("VolunteersRegister","Home")">Register as Volunteer</a>
+    </p>
+</div>
+
+
+<div class="row">
+    <div class="col-md-6">
+        <h4>Latest Incidents</h4>
+        <p>Placeholder for incident feed (replace with partial/listing).</p>
+    </div>
+    <div class="col-md-6">
+        <h4>Active Donation Drives</h4>
+        <p>Placeholder for donation drives.</p>
+    </div>
+</div>

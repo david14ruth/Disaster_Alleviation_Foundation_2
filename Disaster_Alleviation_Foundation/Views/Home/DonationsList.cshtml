@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Donations";
+}
+
+
+<h2>Donations</h2>
+<p><a class="btn btn-primary" href="@Url.Action("DonationCreate","Home")">New Donation</a></p>
+<table class="table">
+    <thead><tr><th>Resource</th><th>Quantity</th><th>Donor</th><th>Status</th></tr></thead>
+    <tbody>
+        @foreach (var donation in ViewBag.donation as List<Dictionary<string, object>>)
+          {
+            <tr>
+                <td>@donation["ResourceType"]</td>
+                <td>@donation["Quantity"]</td>
+                <td>@donation["DateDonated"]</td>
+            </tr>
+          }
+        
+    </tbody>
+</table>

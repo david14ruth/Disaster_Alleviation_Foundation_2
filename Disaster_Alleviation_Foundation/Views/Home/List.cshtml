@@ -1,0 +1,32 @@
+﻿@model Disaster_Alleviation_Foundation.Models.CreateIncident
+@{
+    ViewData["Title"] = "Incidents";
+}
+
+
+<h2>Incidents</h2>
+<p><a class="btn btn-primary" href="@Url.Action("Create","Home")">Report New Incident</a></p>
+<table class="table table-striped">
+    
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Location</th>
+                <th>Date</th>
+                <th>Severity</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var incident in ViewBag.Incidents as List<Dictionary<string, object>>)
+            {
+                <tr>
+                    <td>@incident["Title"]</td>
+                    <td>@incident["Location"]</td>
+                    <td>@incident["DateReported"]</td>
+                    <td>@incident["Severity"]</td>
+                    <td><a class="btn btn-sm btn-outline-secondary" href="#">Details</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>

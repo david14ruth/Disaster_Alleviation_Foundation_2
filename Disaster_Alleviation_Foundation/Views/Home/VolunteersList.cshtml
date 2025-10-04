@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Volunteers";
+}
+
+
+<h2>Volunteers</h2>
+<p><a class="btn btn-primary" href="@Url.Action("Register","Volunteers")">New Volunteer</a></p>
+<table class="table table-hover">
+    <thead><tr><th>Name</th><th>Skills</th><th>Date</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var volunteer in ViewBag.volunteer as List<Dictionary<string, object>>)
+          {
+            <tr>
+                <td>@volunteer["Name"]</td>
+                <td>@volunteer["Skill"]</td>
+                <td>@volunteer["DateJoined"]</td>
+                <td><a class="btn btn-sm btn-outline-secondary">Assign Task</a></td>
+            </tr>
+          }
+    </tbody>
+</table>

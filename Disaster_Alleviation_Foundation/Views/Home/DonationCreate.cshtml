@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Donate Resources";
+}
+
+
+<h2>Donate Resources</h2>
+<form asp-action="CreateDonation" method="post">
+    <div class="mb-3"><label class="form-label">Resource Type</label><input name="ResourceType" class="form-control" /></div>
+    <div class="mb-3"><label class="form-label">Quantity</label><input name="Quantity" type="number" class="form-control" /></div>
+    <div class="mb-3"><label class="form-label">Notes</label><textarea name="Notes" class="form-control"></textarea></div>
+    <button class="btn btn-success" type="submit">Submit Donation</button>
+</form>
